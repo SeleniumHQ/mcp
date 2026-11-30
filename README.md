@@ -59,8 +59,7 @@ Flag names match `@playwright/mcp` wherever they mean the same thing.
 
 ## Tools
 
-Tool names and arguments match `@playwright/mcp` wherever the operation is the same, so habits and skills files carry
-over.
+Tool names and arguments are as follows-
 
 | Tool                       | What it does                                                         |
 | -------------------------- | -------------------------------------------------------------------- |
